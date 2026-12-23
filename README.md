@@ -6,7 +6,6 @@
 ARM GPU·NPU 추론 최적화, 지능형 CCTV 성능인증, RAG·Agent 시스템을 설계하고 운영합니다.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ev1025-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ev1025)
-[![Research Archive](https://img.shields.io/badge/Research%20Archive-ai__research__archive-1f6feb?style=flat-square&logo=gitbook&logoColor=white)](https://github.com/ev1025/ai_research_archive)
 
 </div>
 
