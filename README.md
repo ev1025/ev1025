@@ -1,63 +1,57 @@
-![Career & AI Engineering Roadmap](./career-roadmap.svg)
- <h1 align ='left'> 👨‍🌾 안녕하세요! 
-🌱 꿈을 심는 데이터 분석가 이진우입니다! </h1></br>
+<div align="left">
 
-<h2 align ='left'>📋 Project </h3>
+# 이진우 (Jinwoo Lee)
 
-#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 💳 대안 신용 평가 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🤖 나만의 수학 선생님 만들기 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  🐶 강아지 행복지도  
-[<img height="80em" src="https://github-readme-stats-fdgu.vercel.app/api/pin/?username=ev1025&repo=Alternative-Credit-Scoring" />](https://github.com/ev1025/Alternative-Credit-Scoring)
-&nbsp; &nbsp;[<img height="80em" src="https://github-readme-stats-fdgu.vercel.app/api/pin/?username=ev1025&repo=Gemma2_FineTuning_Math_Teacher_Mingle" />](https://github.com/ev1025/Gemma2_FineTuning_Math_Teacher_Mingle)
-&nbsp; &nbsp;[<img height="80em" src="https://github-readme-stats-fdgu.vercel.app/api/pin/?username=ev1025&repo=happy_dog_map" />](https://github.com/ev1025/happy_dog_map)
-</br>
-</br>
+**CV · LLM/RAG AI 엔지니어 (엠알오디)**  
+ARM GPU·NPU 추론 최적화, 지능형 CCTV 성능인증, RAG·Agent 시스템을 설계하고 운영합니다.
 
-<h2 align ='left'> 🛠️ Skills Stack </h2>
- <h3>
- <img height="27em" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> 
- <img height="27em" src="https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white"/></a> 
- <img height="27em" src="https://img.shields.io/badge/Tableau-2CAAE0?style=flat-square&logo=Tableau&logoColor=white"/></a> 
-  </h3>
-</br>
+[![GitHub](https://img.shields.io/badge/GitHub-ev1025-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ev1025)
+[![Research Archive](https://img.shields.io/badge/Research%20Archive-ai__research__archive-1f6feb?style=flat-square&logo=gitbook&logoColor=white)](https://github.com/ev1025/ai_research_archive)
 
-<h2 align ='left'>  💻Programmers</h2>
+</div>
 
-![Programmers Badge](https://raw.githubusercontent.com/ev1025/Programmers_Badge_Generator/main/result/result.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/roadmap-light.svg" />
+  <img src="./assets/roadmap-dark.svg" alt="Career & AI Engineering Roadmap" width="100%" />
+</picture>
 
-<!--
-<h2 align ='left'> 📈 Github Stats</h2>
-<p align="left">
-<img height="140em" src="https://github-readme-stats-fdgu.vercel.app/api?username=ev1025&show_icons=true" />
-<img height="140em" src="https://github-readme-stats-fdgu.vercel.app/api/top-langs/?username=ev1025&layout=compact&hide=jupyter%20notebook" />
-</p>
+---
 
+## Experience & History
 
-state
-![Anurag's GitHub stats](https://github-readme-stats-fdgu.vercel.app/api?username=ev1025&show_icons=true&hide=issues,prs,&card_width=350)
-![Anurag's GitHub stats](https://github-readme-stats-fdgu.vercel.app/api/top-langs/?username=ev1025&layout=compact&hide=jupyter%20notebook&card_height=160)
+| 기간 | 제목 | 주제 |
+| :--- | :--- | :--- |
+| `2026.02 ~ 현재` | 엠알오디 | CV 모델(YOLO·SAM) ARM GPU·NPU 포팅, 양자화(QAT/PTQ) 최적화, 멀티-NPU 스케줄링 |
+| `2026.06 ~ 2026.12` | 모두의 챌린지 | Qualcomm AI 100 · NVIDIA B200 기반 엣지 추론 파이프라인 구축, KISA 인증(침입·배회·쓰러짐, `26.12`) · TTA V&V 인증(vLLM, `26.11`) 완료 |
+| `2026.07 ~ 2026.09` | XR 오토러닝 | Jetson Thor 기반 SAM2 · Grounding DINO · DINOv2 · CLIP 자동 학습 파이프라인 |
+| `2025.09 ~ 2025.12` | HY교육 · 입시 상담 Agent | RAG · AWS 기반 입시 상담 에이전트 (하이브리드 검색 · Kiwi · Cohere Rerank) |
+| `2023.09 ~ 2024.12` | 럽디 · 그로스 마케터 | GA4 · Hackle 기반 유저 로그 분석 및 자동화 리포트 구축 |
 
-repocard
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ev1025&repo=happy_dog_map)](https://github.com/ev1025/happy_dog_map)  
--->
+---
 
+## Education & Certifications
 
-<!--
-스킬배찌 만드는법
-아이콘 : https://simpleicons.org/?q=MYS
-<img src="https://img.shields.io/badge/쓰고자하는_텍스트-컬러코드?style=flat-square&logo=simpleicons에서_아이콘이름&logoColor=white"/></a>&nbsp
+- **부트캠프:** SeSSAC AI·데이터(`24.12–25.04`), Google ML Bootcamp 5기(`24.07–10`), SNS 마케터 과정(`23.06–08`)
+- **자격증:** 빅데이터분석기사(`24.07`), SQLD(`24.04`), ADsP(`24.03`), 컴활 1급(`23.08`)
+- **학력:** 한양사이버대학교 경영학·경영정보학 졸업
 
--->
+---
 
-<h3 align='center'> </h3>
+## Tech Stack
 
+| 영역 | 기술 |
+| :--- | :--- |
+| **CV** | ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white) ![SAM2](https://img.shields.io/badge/SAM2-0467DF?style=flat-square&logo=meta&logoColor=white) ![Grounding DINO](https://img.shields.io/badge/Grounding%20DINO-2E7D32?style=flat-square) ![DINOv2](https://img.shields.io/badge/DINOv2-0467DF?style=flat-square) ![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square&logo=openai&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white) |
+| **LLM · RAG · Agent** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-0EA5E9?style=flat-square) ![Cohere Rerank](https://img.shields.io/badge/Cohere%20Rerank-39594D?style=flat-square) ![Kiwi](https://img.shields.io/badge/Kiwi-4A5568?style=flat-square) ![Hybrid Search](https://img.shields.io/badge/Hybrid%20Search-2B6CB0?style=flat-square) |
+| **Backend · Infra** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Web · Data** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![GA4](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white) ![Hackle](https://img.shields.io/badge/Hackle-4F46E5?style=flat-square) |
+| **Hardware · Workflow** | ![ARM GPU](https://img.shields.io/badge/ARM%20GPU-0091BD?style=flat-square&logo=arm&logoColor=white) ![Qualcomm AI 100](https://img.shields.io/badge/Qualcomm%20AI%20100-3253DC?style=flat-square&logo=qualcomm&logoColor=white) ![NVIDIA B200](https://img.shields.io/badge/NVIDIA%20B200-76B900?style=flat-square&logo=nvidia&logoColor=white) ![NVIDIA Jetson Thor](https://img.shields.io/badge/NVIDIA%20Jetson%20Thor-76B900?style=flat-square&logo=nvidia&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) |
 
-<!--
-오류 : Something went wrong! file an issue at https://tiny.one/readme-stats 
- -> https://devjaewoo.tistory.com/m/170// 보고 해결
+---
 
-deloy할 때 오류
-The name contains invalid characters. Only letters, digits, and underscores are allowed. Furthermore, the name should start with a letter. 
--> name에 공백없는지 확인
-토큰 : REMOVED
+## Currently Working On
 
-
--->
+- 지능형 CCTV 탐지 고도화 및 다채널 NPU 추론 파이프라인 최적화
+- 상용 객체 검출 모델 라이선스 전환 검토 (AGPL-3.0 → Apache-2.0 / MIT)
+- 내부 AI 워크플로우 대시보드 및 연구 저장소 아카이브 정리
