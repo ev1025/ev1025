@@ -2,8 +2,7 @@
 
 # 이진우 (Jinwoo Lee)
 
-**AI 엔지니어 (CV · LLM / RAG)**  
-ARM GPU·NPU 추론 최적화, 지능형 CCTV 성능인증, RAG·Agent 시스템을 설계하고 운영합니다.
+**AI Engineer** · Computer Vision · LLM / RAG · Edge Inference
 
 [![GitHub](https://img.shields.io/badge/GitHub-ev1025-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ev1025)
 
