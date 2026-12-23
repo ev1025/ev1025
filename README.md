@@ -21,11 +21,11 @@ ARM GPU·NPU 추론 최적화, 지능형 CCTV 성능인증, RAG·Agent 시스템
 
 | 기간 | 제목 | 주제 |
 | :--- | :--- | :--- |
-| `2026.02 ~ 현재` | **엠알오디** | - CV 모델(YOLO · SAM) ARM GPU · NPU 포팅<br/>- 양자화(QAT / PTQ) 최적화 및 멀티-NPU 스케줄링 |
-| `2026.06 ~ 2026.12` | **모두의 챌린지** | - Qualcomm AI 100 · NVIDIA B200 기반 엣지 추론 파이프라인 구축<br/>- KISA 인증 완료 (침입 · 배회 · 쓰러짐, `26.12`)<br/>- TTA V&V 인증 완료 (Qualcomm AI 100 · vLLM, `26.11`) |
-| `2026.07 ~ 2026.09` | **XR 오토러닝** | - Jetson Thor 기반 자동 학습 파이프라인 구축<br/>- SAM2 · Grounding DINO · DINOv2 · CLIP 자동 라벨링 |
-| `2025.09 ~ 2025.12` | **HY교육 · 입시 상담 Agent** | - 한국어 특화 하이브리드 검색 파이프라인 구축 (Kiwi 토크나이저 · Cohere Rerank, Weaviate · Elasticsearch 성능 비교)<br/>- GPT API 기반 입시 상담 RAG 에이전트 설계 및 LangSmith 연동 모니터링<br/>- GitHub Actions · AWS 기반 CI/CD 배포 자동화 및 운영 |
-| `2023.09 ~ 2024.12` | **럽디 · 그로스 마케터** | - GA4 · Hackle 기반 유저 로그 분석<br/>- 마케팅 성과 자동화 리포트 구축 |
+| `2026.02 ~ 현재` | **엠알오디**<br/>(AI 엔지니어) | - CV 모델(YOLO · SAM) ARM GPU · NPU 포팅<br/>- 양자화(QAT / PTQ) 최적화 및 멀티-NPU 스케줄링 |
+| `2026.06 ~ 2026.12` | **모두의 챌린지**<br/>(엠알오디) | - Qualcomm AI 100 · NVIDIA B200 기반 엣지 추론 파이프라인 구축<br/>- KISA 인증 완료 (침입 · 배회 · 쓰러짐, `26.12`)<br/>- TTA V&V 인증 완료 (Qualcomm AI 100 · vLLM, `26.11`) |
+| `2026.07 ~ 2026.09` | **XR 오토러닝**<br/>(엠알오디) | - Jetson Thor 기반 자동 학습 파이프라인 구축<br/>- SAM2 · Grounding DINO · DINOv2 · CLIP 자동 라벨링 |
+| `2025.09 ~ 2025.12` | **입시 상담 Agent**<br/>(HY교육) | - 한국어 특화 하이브리드 검색 파이프라인 구축 (Kiwi 토크나이저 · Cohere Rerank, Weaviate · Elasticsearch 성능 비교)<br/>- GPT API 기반 입시 상담 RAG 에이전트 설계 및 LangSmith 연동 모니터링<br/>- GitHub Actions · AWS 기반 CI/CD 배포 자동화 및 운영 |
+| `2023.09 ~ 2024.12` | **럽디**<br/>(그로스 마케터) | - GA4 · Hackle 기반 유저 로그 분석<br/>- 마케팅 성과 자동화 리포트 구축 |
 
 ---
 
