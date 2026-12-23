@@ -1,18 +1,4 @@
-```mermaid
-gitGraph
-    commit id: "경영학 · 현장/그로스마케팅"
-    branch ai-pivot
-    checkout ai-pivot
-    commit id: "Google ML · SeSSAC AI"
-    commit id: "대학 입학처 RAG (비용 90%↓)"
-    checkout main
-    merge ai-pivot tag: "AI 엔지니어 전환"
-    branch on-device
-    checkout on-device
-    commit id: "엠아르오디펜스 입사"
-    commit id: "LangGraph · XR 오토러닝"
-    commit id: "KISA CCTV · TTA vLLM 인증" type: HIGHLIGHT
-```
+![Career & AI Engineering Roadmap](./career-roadmap.svg)
  <h1 align ='left'> 👨‍🌾 안녕하세요! 
 🌱 꿈을 심는 데이터 분석가 이진우입니다! </h1></br>
 
