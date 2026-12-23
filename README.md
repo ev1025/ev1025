@@ -23,7 +23,7 @@
 
 | 기간 | 프로젝트 | 주요 내용 |
 | :--- | :--- | :--- |
-| `2026.06 ~ 2026.12` | **모두의 챌린지**<br/>(엠알오디) | - Qualcomm AI 100 · NVIDIA B200 이종 가속기 기반 추론 · 서빙 파이프라인 구축<br/>- TTA V&V 인증 완료 (Qualcomm AI 100 · vLLM, `2026.11`)<br/>- KISA 지능형 CCTV 성능시험인증 완료 (침입 · 배회 · 쓰러짐, `2026.12`) |
+| `2026.06 ~ 2026.12` | **모두의 챌린지**<br/>(엠알오디) | - Qualcomm AI 100 · NVIDIA B200 이종 가속기 기반 추론 · 서빙 파이프라인 구축<br/>- TTA V&V 인증 완료 (Qualcomm AI 100 · vLLM, `2026.11`)<br/>- KISA 지능형 CCTV 성능시험인증 완료 (침입 · 배회 · 방화, `2026.12`) |
 | `2026.07 ~ 2026.09` | **XR 오토러닝**<br/>(엠알오디) | - Jetson Thor 기반 자동 학습 파이프라인 구축<br/>- SAM2 · YOLO · Grounding DINO · DINOv2 · CLIP 자동 라벨링 |
 | `2025.09 ~ 2025.12` | **입시 상담 Agent**<br/>(HY교육) | - 한국어 특화 하이브리드 검색 파이프라인 구축<br/>&nbsp;&nbsp;(Kiwi 토크나이저 · Cohere Rerank, OpenSearch · Elasticsearch · Weaviate 성능 비교)<br/>- GPT API 기반 RAG 에이전트 설계 및 LangSmith 연동 모니터링<br/>- GitHub Actions · AWS 기반 CI/CD 배포 자동화 및 운영 |
 
